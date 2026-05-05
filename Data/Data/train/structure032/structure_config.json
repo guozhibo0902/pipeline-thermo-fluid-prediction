@@ -1,0 +1,20 @@
+{
+    "num_segments": 3,
+    "main_segment_length": 10.25,
+    "pipe_diameter": 2.57,
+    "wall_thickness": 0.07,
+    "branch_segment_length": 4.21,
+    "branch_diameter": 1.8,
+    "elastic_modulus": 210000000000.0,
+    "poisson_ratio": 0.3,
+    "density_pipe": 7850,
+    "inlet_velocity": 23.33,
+    "branch_inlet_velocity": 34.99,
+    "inlet_temperature": 119.39,
+    "branch_inlet_temperature": 179.09,
+    "turbulence_intensity": 0.089,
+    "outlet_pressure": 1000,
+    "density_fluid": 1.7,
+    "thermal_conductivity": 0.0168,
+    "dynamic_viscosity": 8.7e-06
+}
